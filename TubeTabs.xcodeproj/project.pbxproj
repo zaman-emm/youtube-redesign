@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A6F63DDCC4382B6026C5E95 /* Shorts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C3EED234D305CC09BCD407 /* Shorts.swift */; };
+		1A5946422C6174E77357C0FB /* TabsChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9612529614373B389EFF4151 /* TabsChrome.swift */; };
+		24E2953D0D7A3D26BDA2BEEA /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2586723BA5A2E26841E96F78 /* Feed.swift */; };
+		34DAD60004997DA536CE62B8 /* Current.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67AE946455D0D9F9B113D16A /* Current.swift */; };
+		4B9678C1A3E1CBCC6E51966F /* TabsBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED053B4C090FF98E4195E8E1 /* TabsBar.swift */; };
+		73341BA357C9CECCE43A6747 /* Redesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63D2E061110F152A7833FD9B /* Redesign.swift */; };
+		754B0E1EB1BE7C53ABA7F828 /* TabsSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE55B10CFF0945395D2D729 /* TabsSlide.swift */; };
+		BB24C4652147C0E954C60CB8 /* TabsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE406C698BC1347CDA8253C9 /* TabsUITests.swift */; };
+		C42C45C04F13265F4F83262B /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9CAF43D5FF7F4E5B4F4F279 /* Model.swift */; };
+		CBF4EBB6B2864B760B3EB9BF /* Tabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DFED2F0BD4CF4D530FC3FF7 /* Tabs.swift */; };
+		CCEA5DFDBE33CC5AA605DE0C /* TubeTabsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E51D4C830A51E4366C35D0 /* TubeTabsApp.swift */; };
+		F1853CE10E904374C0E0FBE4 /* Header.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D463A703FE584DFAA09E9A /* Header.swift */; };
+		F3CFCCF80B517560648AD2F2 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734D36D341E7E77DBA2AE3B1 /* Design.swift */; };
+		FCA416484C3DF965004EC02A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 350898FB3C4AB9A8E932826B /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2F1E8652C60A5898132CD3A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 827ACC906CE2DB448065B757 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33821838E0AF907C7D1B8A31;
+			remoteInfo = TubeTabs;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		22E51D4C830A51E4366C35D0 /* TubeTabsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TubeTabsApp.swift; sourceTree = "<group>"; };
+		2586723BA5A2E26841E96F78 /* Feed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feed.swift; sourceTree = "<group>"; };
+		299318D97D136EE075228645 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		350898FB3C4AB9A8E932826B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		41C3EED234D305CC09BCD407 /* Shorts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shorts.swift; sourceTree = "<group>"; };
+		4DFED2F0BD4CF4D530FC3FF7 /* Tabs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tabs.swift; sourceTree = "<group>"; };
+		63D2E061110F152A7833FD9B /* Redesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Redesign.swift; sourceTree = "<group>"; };
+		67AE946455D0D9F9B113D16A /* Current.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Current.swift; sourceTree = "<group>"; };
+		734D36D341E7E77DBA2AE3B1 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		7CE55B10CFF0945395D2D729 /* TabsSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsSlide.swift; sourceTree = "<group>"; };
+		9612529614373B389EFF4151 /* TabsChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsChrome.swift; sourceTree = "<group>"; };
+		9B9454E8834F1E995FB3A89B /* TubeTabsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TubeTabsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9CAF43D5FF7F4E5B4F4F279 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		BE406C698BC1347CDA8253C9 /* TabsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsUITests.swift; sourceTree = "<group>"; };
+		C0AD33FCF7B51D9163FA6757 /* TubeTabs.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TubeTabs.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C6D463A703FE584DFAA09E9A /* Header.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Header.swift; sourceTree = "<group>"; };
+		ED053B4C090FF98E4195E8E1 /* TabsBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsBar.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		27927C56A8B57EDE143B0885 = {
+			isa = PBXGroup;
+			children = (
+				FA8889766B67948711B568AD /* App */,
+				7FFB1633E3C7318B0A4EA82A /* UITests */,
+				E0C23CF36465AB21B31B3D9B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7FFB1633E3C7318B0A4EA82A /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				BE406C698BC1347CDA8253C9 /* TabsUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D1A75187816166F891485471 /* Tabs */ = {
+			isa = PBXGroup;
+			children = (
+				4DFED2F0BD4CF4D530FC3FF7 /* Tabs.swift */,
+				ED053B4C090FF98E4195E8E1 /* TabsBar.swift */,
+				9612529614373B389EFF4151 /* TabsChrome.swift */,
+				7CE55B10CFF0945395D2D729 /* TabsSlide.swift */,
+			);
+			path = Tabs;
+			sourceTree = "<group>";
+		};
+		E0C23CF36465AB21B31B3D9B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C0AD33FCF7B51D9163FA6757 /* TubeTabs.app */,
+				9B9454E8834F1E995FB3A89B /* TubeTabsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA8889766B67948711B568AD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				350898FB3C4AB9A8E932826B /* Assets.xcassets */,
+				67AE946455D0D9F9B113D16A /* Current.swift */,
+				734D36D341E7E77DBA2AE3B1 /* Design.swift */,
+				2586723BA5A2E26841E96F78 /* Feed.swift */,
+				C6D463A703FE584DFAA09E9A /* Header.swift */,
+				299318D97D136EE075228645 /* Info.plist */,
+				B9CAF43D5FF7F4E5B4F4F279 /* Model.swift */,
+				63D2E061110F152A7833FD9B /* Redesign.swift */,
+				41C3EED234D305CC09BCD407 /* Shorts.swift */,
+				22E51D4C830A51E4366C35D0 /* TubeTabsApp.swift */,
+				D1A75187816166F891485471 /* Tabs */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		33821838E0AF907C7D1B8A31 /* TubeTabs */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3017F1C41DB801B44DA0AB08 /* Build configuration list for PBXNativeTarget "TubeTabs" */;
+			buildPhases = (
+				18B072AAA053772D2A9C7A02 /* Sources */,
+				75DAD29B14BBE7BDA84446D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TubeTabs;
+			packageProductDependencies = (
+			);
+			productName = TubeTabs;
+			productReference = C0AD33FCF7B51D9163FA6757 /* TubeTabs.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CE07E4282A45DD254118099C /* TubeTabsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E14BB9311E7CD8283BB1F953 /* Build configuration list for PBXNativeTarget "TubeTabsUITests" */;
+			buildPhases = (
+				A11D90D997E9BCA398EA774C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				904CC28841458A53E7C469B1 /* PBXTargetDependency */,
+			);
+			name = TubeTabsUITests;
+			packageProductDependencies = (
+			);
+			productName = TubeTabsUITests;
+			productReference = 9B9454E8834F1E995FB3A89B /* TubeTabsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		827ACC906CE2DB448065B757 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CE07E4282A45DD254118099C = {
+						TestTargetID = 33821838E0AF907C7D1B8A31;
+					};
+				};
+			};
+			buildConfigurationList = E770CA1D322B8FC5172268BB /* Build configuration list for PBXProject "TubeTabs" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 27927C56A8B57EDE143B0885;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				33821838E0AF907C7D1B8A31 /* TubeTabs */,
+				CE07E4282A45DD254118099C /* TubeTabsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		75DAD29B14BBE7BDA84446D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCA416484C3DF965004EC02A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18B072AAA053772D2A9C7A02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34DAD60004997DA536CE62B8 /* Current.swift in Sources */,
+				F3CFCCF80B517560648AD2F2 /* Design.swift in Sources */,
+				24E2953D0D7A3D26BDA2BEEA /* Feed.swift in Sources */,
+				F1853CE10E904374C0E0FBE4 /* Header.swift in Sources */,
+				C42C45C04F13265F4F83262B /* Model.swift in Sources */,
+				73341BA357C9CECCE43A6747 /* Redesign.swift in Sources */,
+				0A6F63DDCC4382B6026C5E95 /* Shorts.swift in Sources */,
+				CBF4EBB6B2864B760B3EB9BF /* Tabs.swift in Sources */,
+				4B9678C1A3E1CBCC6E51966F /* TabsBar.swift in Sources */,
+				1A5946422C6174E77357C0FB /* TabsChrome.swift in Sources */,
+				754B0E1EB1BE7C53ABA7F828 /* TabsSlide.swift in Sources */,
+				CCEA5DFDBE33CC5AA605DE0C /* TubeTabsApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A11D90D997E9BCA398EA774C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB24C4652147C0E954C60CB8 /* TabsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		904CC28841458A53E7C469B1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 33821838E0AF907C7D1B8A31 /* TubeTabs */;
+			targetProxy = 2F1E8652C60A5898132CD3A8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0898470E2C7B33CB4BBF4319 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TubeTabs;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1BFC0F2B00A9434BB9A394DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TubeTabsUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TubeTabs;
+			};
+			name = Debug;
+		};
+		632E312C754DB246DBABB266 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E1ECE34F5E1FE988E172A9C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TubeTabsUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TubeTabs;
+			};
+			name = Release;
+		};
+		E633CEE3ECB44D04767B1F79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TubeTabs;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA128904ECD753A8F04A21A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3017F1C41DB801B44DA0AB08 /* Build configuration list for PBXNativeTarget "TubeTabs" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E633CEE3ECB44D04767B1F79 /* Debug */,
+				0898470E2C7B33CB4BBF4319 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E14BB9311E7CD8283BB1F953 /* Build configuration list for PBXNativeTarget "TubeTabsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BFC0F2B00A9434BB9A394DA /* Debug */,
+				E1ECE34F5E1FE988E172A9C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E770CA1D322B8FC5172268BB /* Build configuration list for PBXProject "TubeTabs" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				632E312C754DB246DBABB266 /* Debug */,
+				FA128904ECD753A8F04A21A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 827ACC906CE2DB448065B757 /* Project object */;
+}

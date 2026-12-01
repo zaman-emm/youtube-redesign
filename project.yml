@@ -1,0 +1,36 @@
+name: TubeTabs
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget: { iOS: "26.0" }
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGNING_ALLOWED: "NO"
+targets:
+  TubeTabs:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.TubeTabs
+    sources: [{ path: App, excludes: ["Tabs/LICENSE"] }]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: TubeTabs
+        CADisableMinimumFrameDurationOnPhone: true
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Dark
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+  TubeTabsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{ target: TubeTabs }]
+    settings: { base: { GENERATE_INFOPLIST_FILE: "YES", PRODUCT_BUNDLE_IDENTIFIER: com.example.TubeTabsUITests } }
+schemes:
+  TubeTabs:
+    build: { targets: { TubeTabs: all, TubeTabsUITests: [test] } }
+    test: { targets: [TubeTabsUITests] }
